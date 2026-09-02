@@ -17,6 +17,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install pandas
+      - name: Fix official ANS dataset path
+        run: sed -i 's#informacoes_consolidadas_de_beneficiarios/#informacoes_consolidadas_de_beneficiarios-024/#' scripts/build_data.py
       - run: python scripts/build_data.py
       - name: Commit generated data
         run: |
