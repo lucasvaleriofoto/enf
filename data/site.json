@@ -1,0 +1,850 @@
+{
+  "generated_at": "2026-09-02T18:48:09.608180+00:00",
+  "scope": "Sprint 1 — Inteligência de Mercado em Saúde Privada — Recife",
+  "cities": [
+    {
+      "municipio": "Recife",
+      "codigo_ibge": "261160",
+      "populacao": 1588983,
+      "beneficiarios": 636442,
+      "beneficiarios_12m_atras": 643174,
+      "cobertura": 40.05,
+      "crescimento_12m": -1.05,
+      "hospitais": 86,
+      "leitos": 11132,
+      "hospitais_100k_hab": 5.41,
+      "leitos_100k_hab": 700.57,
+      "hospitais_10k_ben": 1.35,
+      "leitos_10k_ben": 174.91,
+      "top3": 61.11,
+      "top5": 74.43,
+      "hhi": 1754.46,
+      "potencial": 80.5,
+      "pressao": 51.44
+    },
+    {
+      "municipio": "Jaboatão dos Guararapes",
+      "codigo_ibge": "260790",
+      "populacao": 685222,
+      "beneficiarios": 154885,
+      "beneficiarios_12m_atras": 155480,
+      "cobertura": 22.6,
+      "crescimento_12m": -0.38,
+      "hospitais": 7,
+      "leitos": 609,
+      "hospitais_100k_hab": 1.02,
+      "leitos_100k_hab": 88.88,
+      "hospitais_10k_ben": 0.45,
+      "leitos_10k_ben": 39.32,
+      "top3": 64.24,
+      "top5": 75.03,
+      "hhi": 2321.23,
+      "potencial": 26.16,
+      "pressao": 3.99
+    },
+    {
+      "municipio": "Olinda",
+      "codigo_ibge": "260960",
+      "populacao": 364087,
+      "beneficiarios": 101639,
+      "beneficiarios_12m_atras": 102229,
+      "cobertura": 27.92,
+      "crescimento_12m": -0.58,
+      "hospitais": 4,
+      "leitos": 558,
+      "hospitais_100k_hab": 1.1,
+      "leitos_100k_hab": 153.26,
+      "hospitais_10k_ben": 0.39,
+      "leitos_10k_ben": 54.9,
+      "top3": 69.98,
+      "top5": 78.73,
+      "hhi": 2993.56,
+      "potencial": 23.42,
+      "pressao": 6.46
+    },
+    {
+      "municipio": "Paulista",
+      "codigo_ibge": "261070",
+      "populacao": 367155,
+      "beneficiarios": 83529,
+      "beneficiarios_12m_atras": 83837,
+      "cobertura": 22.75,
+      "crescimento_12m": -0.37,
+      "hospitais": 6,
+      "leitos": 389,
+      "hospitais_100k_hab": 1.63,
+      "leitos_100k_hab": 105.95,
+      "hospitais_10k_ben": 0.72,
+      "leitos_10k_ben": 46.57,
+      "top3": 69.83,
+      "top5": 78.03,
+      "hhi": 3225.14,
+      "potencial": 18.0,
+      "pressao": 9.72
+    },
+    {
+      "municipio": "Cabo de Santo Agostinho",
+      "codigo_ibge": "260290",
+      "populacao": 219044,
+      "beneficiarios": 56077,
+      "beneficiarios_12m_atras": 47739,
+      "cobertura": 25.6,
+      "crescimento_12m": 17.47,
+      "hospitais": 9,
+      "leitos": 413,
+      "hospitais_100k_hab": 4.11,
+      "leitos_100k_hab": 188.55,
+      "hospitais_10k_ben": 1.6,
+      "leitos_10k_ben": 73.65,
+      "top3": 75.17,
+      "top5": 82.54,
+      "hhi": 3336.3,
+      "potencial": 35.82,
+      "pressao": 31.1
+    },
+    {
+      "municipio": "Camaragibe",
+      "codigo_ibge": "260345",
+      "populacao": 156425,
+      "beneficiarios": 29069,
+      "beneficiarios_12m_atras": 29517,
+      "cobertura": 18.58,
+      "crescimento_12m": -1.52,
+      "hospitais": 14,
+      "leitos": 646,
+      "hospitais_100k_hab": 8.95,
+      "leitos_100k_hab": 412.98,
+      "hospitais_10k_ben": 4.82,
+      "leitos_10k_ben": 222.23,
+      "top3": 67.43,
+      "top5": 77.15,
+      "hhi": 2765.54,
+      "potencial": 7.12,
+      "pressao": 100.0
+    },
+    {
+      "municipio": "Abreu e Lima",
+      "codigo_ibge": "260005",
+      "populacao": 104527,
+      "beneficiarios": 18243,
+      "beneficiarios_12m_atras": 17944,
+      "cobertura": 17.45,
+      "crescimento_12m": 1.67,
+      "hospitais": 3,
+      "leitos": 106,
+      "hospitais_100k_hab": 2.87,
+      "leitos_100k_hab": 101.41,
+      "hospitais_10k_ben": 1.64,
+      "leitos_10k_ben": 58.1,
+      "top3": 71.95,
+      "top5": 83.28,
+      "hhi": 3256.61,
+      "potencial": 8.15,
+      "pressao": 23.71
+    },
+    {
+      "municipio": "São Lourenço da Mata",
+      "codigo_ibge": "261370",
+      "populacao": 118719,
+      "beneficiarios": 14680,
+      "beneficiarios_12m_atras": 13748,
+      "cobertura": 12.37,
+      "crescimento_12m": 6.78,
+      "hospitais": 1,
+      "leitos": 33,
+      "hospitais_100k_hab": 0.84,
+      "leitos_100k_hab": 27.8,
+      "hospitais_10k_ben": 0.68,
+      "leitos_10k_ben": 22.48,
+      "top3": 71.55,
+      "top5": 81.32,
+      "hhi": 3457.83,
+      "potencial": 8.93,
+      "pressao": 2.17
+    }
+  ],
+  "sources": {
+    "ibge": {
+      "name": "IBGE — Estimativas da População 2026",
+      "reference_date": "2026-07-01",
+      "url": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/estimativa_dou_2026.pdf"
+    },
+    "ans_current": {
+      "name": "ANS — Informações Consolidadas de Beneficiários",
+      "competence": "2026-06",
+      "url": "https://dadosabertos.ans.gov.br/FTP/PDA/informacoes_consolidadas_de_beneficiarios-024/202606/pda-024-icb-PE-2026_06.zip",
+      "coverage_filter_field": "COBERTURA_ASSIST_PLAN",
+      "coverage_filter_values": [
+        "Médico-hospitalar"
+      ]
+    },
+    "ans_previous": {
+      "name": "ANS — Informações Consolidadas de Beneficiários",
+      "competence": "2025-06",
+      "url": "https://dadosabertos.ans.gov.br/FTP/PDA/informacoes_consolidadas_de_beneficiarios-024/202506/pda-024-icb-PE-2025_06.zip"
+    },
+    "cnes": {
+      "name": "Ministério da Saúde / CNES — Hospitais e Leitos 2026",
+      "competence": "202607",
+      "url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/Leitos_SUS/Leitos_csv_2026.zip",
+      "convention": "Hospitais = CNES distintos presentes na base de leitos, com soma de leitos existentes > 0; leitos = soma de QT_EXIST na competência mais recente."
+    }
+  },
+  "methodology": {
+    "potential_weights": {
+      "beneficiarios": 0.35,
+      "cobertura": 0.25,
+      "crescimento_12m": 0.2,
+      "populacao": 0.2
+    },
+    "pressure_weights": {
+      "hospitais_10k_beneficiarios": 0.3333333333333333,
+      "leitos_10k_beneficiarios": 0.3333333333333333,
+      "hospitais_100k_habitantes": 0.3333333333333333
+    },
+    "normalization": "min-max entre os 8 municípios",
+    "hhi_scale": "0–10.000"
+  },
+  "operators": [
+    {
+      "municipio": "Recife",
+      "registro_ans": "368253",
+      "operadora": "HAPVIDA ASSISTENCIA MEDICA S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 224744,
+      "participacao": 35.31
+    },
+    {
+      "municipio": "Recife",
+      "registro_ans": "344885",
+      "operadora": "UNIMED RECIFE COOPERATIVA DE TRABALHO MÉDICO",
+      "modalidade": "COOPERATIVA MÉDICA",
+      "beneficiarios": 113286,
+      "participacao": 17.8
+    },
+    {
+      "municipio": "Recife",
+      "registro_ans": "5711",
+      "operadora": "BRADESCO SAÚDE S.A.",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 50916,
+      "participacao": 8.0
+    },
+    {
+      "municipio": "Recife",
+      "registro_ans": "6246",
+      "operadora": "SUL AMERICA COMPANHIA DE SEGURO SAÚDE",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 48213,
+      "participacao": 7.58
+    },
+    {
+      "municipio": "Recife",
+      "registro_ans": "326305",
+      "operadora": "AMIL ASSISTÊNCIA MÉDICA INTERNACIONAL S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 36568,
+      "participacao": 5.75
+    },
+    {
+      "municipio": "Recife",
+      "registro_ans": "339679",
+      "operadora": "UNIMED CNU - COOPERATIVA CENTRAL",
+      "modalidade": "COOPERATIVA MÉDICA",
+      "beneficiarios": 22178,
+      "participacao": 3.48
+    },
+    {
+      "municipio": "Recife",
+      "registro_ans": "346659",
+      "operadora": "CAIXA DE ASSISTÊNCIA DOS FUNCIONÁRIOS DO BANCO DO BRASIL",
+      "modalidade": "AUTOGESTÃO",
+      "beneficiarios": 15240,
+      "participacao": 2.39
+    },
+    {
+      "municipio": "Recife",
+      "registro_ans": "421715",
+      "operadora": "BRADESCO SAÚDE - OPERADORA DE PLANOS  S/A",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 13833,
+      "participacao": 2.17
+    },
+    {
+      "municipio": "Recife",
+      "registro_ans": "323080",
+      "operadora": "GEAP AUTOGESTÃO EM SAÚDE",
+      "modalidade": "AUTOGESTÃO",
+      "beneficiarios": 10655,
+      "participacao": 1.67
+    },
+    {
+      "municipio": "Recife",
+      "registro_ans": "359017",
+      "operadora": "NOTRE DAME INTERMÉDICA SAÚDE S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 9644,
+      "participacao": 1.52
+    },
+    {
+      "municipio": "Jaboatão dos Guararapes",
+      "registro_ans": "368253",
+      "operadora": "HAPVIDA ASSISTENCIA MEDICA S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 69756,
+      "participacao": 45.04
+    },
+    {
+      "municipio": "Jaboatão dos Guararapes",
+      "registro_ans": "344885",
+      "operadora": "UNIMED RECIFE COOPERATIVA DE TRABALHO MÉDICO",
+      "modalidade": "COOPERATIVA MÉDICA",
+      "beneficiarios": 16894,
+      "participacao": 10.91
+    },
+    {
+      "municipio": "Jaboatão dos Guararapes",
+      "registro_ans": "5711",
+      "operadora": "BRADESCO SAÚDE S.A.",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 12845,
+      "participacao": 8.29
+    },
+    {
+      "municipio": "Jaboatão dos Guararapes",
+      "registro_ans": "339679",
+      "operadora": "UNIMED CNU - COOPERATIVA CENTRAL",
+      "modalidade": "COOPERATIVA MÉDICA",
+      "beneficiarios": 8555,
+      "participacao": 5.52
+    },
+    {
+      "municipio": "Jaboatão dos Guararapes",
+      "registro_ans": "6246",
+      "operadora": "SUL AMERICA COMPANHIA DE SEGURO SAÚDE",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 8166,
+      "participacao": 5.27
+    },
+    {
+      "municipio": "Jaboatão dos Guararapes",
+      "registro_ans": "326305",
+      "operadora": "AMIL ASSISTÊNCIA MÉDICA INTERNACIONAL S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 8121,
+      "participacao": 5.24
+    },
+    {
+      "municipio": "Jaboatão dos Guararapes",
+      "registro_ans": "421715",
+      "operadora": "BRADESCO SAÚDE - OPERADORA DE PLANOS  S/A",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 3183,
+      "participacao": 2.06
+    },
+    {
+      "municipio": "Jaboatão dos Guararapes",
+      "registro_ans": "422053",
+      "operadora": "ASSOCIAÇÃO FCA SAÚDE",
+      "modalidade": "AUTOGESTÃO",
+      "beneficiarios": 2587,
+      "participacao": 1.67
+    },
+    {
+      "municipio": "Jaboatão dos Guararapes",
+      "registro_ans": "701",
+      "operadora": "UNIMED SEGUROS SAÚDE S/A",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 2586,
+      "participacao": 1.67
+    },
+    {
+      "municipio": "Jaboatão dos Guararapes",
+      "registro_ans": "358053",
+      "operadora": "SELECT OPERADORA DE PLANO DE SAUDE LTDA",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 2353,
+      "participacao": 1.52
+    },
+    {
+      "municipio": "Olinda",
+      "registro_ans": "368253",
+      "operadora": "HAPVIDA ASSISTENCIA MEDICA S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 53382,
+      "participacao": 52.52
+    },
+    {
+      "municipio": "Olinda",
+      "registro_ans": "344885",
+      "operadora": "UNIMED RECIFE COOPERATIVA DE TRABALHO MÉDICO",
+      "modalidade": "COOPERATIVA MÉDICA",
+      "beneficiarios": 11939,
+      "participacao": 11.75
+    },
+    {
+      "municipio": "Olinda",
+      "registro_ans": "326305",
+      "operadora": "AMIL ASSISTÊNCIA MÉDICA INTERNACIONAL S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 5805,
+      "participacao": 5.71
+    },
+    {
+      "municipio": "Olinda",
+      "registro_ans": "5711",
+      "operadora": "BRADESCO SAÚDE S.A.",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 5204,
+      "participacao": 5.12
+    },
+    {
+      "municipio": "Olinda",
+      "registro_ans": "6246",
+      "operadora": "SUL AMERICA COMPANHIA DE SEGURO SAÚDE",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 3695,
+      "participacao": 3.64
+    },
+    {
+      "municipio": "Olinda",
+      "registro_ans": "339679",
+      "operadora": "UNIMED CNU - COOPERATIVA CENTRAL",
+      "modalidade": "COOPERATIVA MÉDICA",
+      "beneficiarios": 2702,
+      "participacao": 2.66
+    },
+    {
+      "municipio": "Olinda",
+      "registro_ans": "421715",
+      "operadora": "BRADESCO SAÚDE - OPERADORA DE PLANOS  S/A",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 2646,
+      "participacao": 2.6
+    },
+    {
+      "municipio": "Olinda",
+      "registro_ans": "323080",
+      "operadora": "GEAP AUTOGESTÃO EM SAÚDE",
+      "modalidade": "AUTOGESTÃO",
+      "beneficiarios": 1514,
+      "participacao": 1.49
+    },
+    {
+      "municipio": "Olinda",
+      "registro_ans": "422053",
+      "operadora": "ASSOCIAÇÃO FCA SAÚDE",
+      "modalidade": "AUTOGESTÃO",
+      "beneficiarios": 1089,
+      "participacao": 1.07
+    },
+    {
+      "municipio": "Olinda",
+      "registro_ans": "346659",
+      "operadora": "CAIXA DE ASSISTÊNCIA DOS FUNCIONÁRIOS DO BANCO DO BRASIL",
+      "modalidade": "AUTOGESTÃO",
+      "beneficiarios": 1026,
+      "participacao": 1.01
+    },
+    {
+      "municipio": "Paulista",
+      "registro_ans": "368253",
+      "operadora": "HAPVIDA ASSISTENCIA MEDICA S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 46088,
+      "participacao": 55.18
+    },
+    {
+      "municipio": "Paulista",
+      "registro_ans": "344885",
+      "operadora": "UNIMED RECIFE COOPERATIVA DE TRABALHO MÉDICO",
+      "modalidade": "COOPERATIVA MÉDICA",
+      "beneficiarios": 7208,
+      "participacao": 8.63
+    },
+    {
+      "municipio": "Paulista",
+      "registro_ans": "5711",
+      "operadora": "BRADESCO SAÚDE S.A.",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 5035,
+      "participacao": 6.03
+    },
+    {
+      "municipio": "Paulista",
+      "registro_ans": "326305",
+      "operadora": "AMIL ASSISTÊNCIA MÉDICA INTERNACIONAL S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 3747,
+      "participacao": 4.49
+    },
+    {
+      "municipio": "Paulista",
+      "registro_ans": "339679",
+      "operadora": "UNIMED CNU - COOPERATIVA CENTRAL",
+      "modalidade": "COOPERATIVA MÉDICA",
+      "beneficiarios": 3099,
+      "participacao": 3.71
+    },
+    {
+      "municipio": "Paulista",
+      "registro_ans": "422053",
+      "operadora": "ASSOCIAÇÃO FCA SAÚDE",
+      "modalidade": "AUTOGESTÃO",
+      "beneficiarios": 2792,
+      "participacao": 3.34
+    },
+    {
+      "municipio": "Paulista",
+      "registro_ans": "6246",
+      "operadora": "SUL AMERICA COMPANHIA DE SEGURO SAÚDE",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 2484,
+      "participacao": 2.97
+    },
+    {
+      "municipio": "Paulista",
+      "registro_ans": "421715",
+      "operadora": "BRADESCO SAÚDE - OPERADORA DE PLANOS  S/A",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 2246,
+      "participacao": 2.69
+    },
+    {
+      "municipio": "Paulista",
+      "registro_ans": "416428",
+      "operadora": "SUL AMÉRICA PARANÁ CLÍNICAS SERVIÇOS DE SAÚDE S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 1079,
+      "participacao": 1.29
+    },
+    {
+      "municipio": "Paulista",
+      "registro_ans": "359017",
+      "operadora": "NOTRE DAME INTERMÉDICA SAÚDE S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 992,
+      "participacao": 1.19
+    },
+    {
+      "municipio": "Cabo de Santo Agostinho",
+      "registro_ans": "368253",
+      "operadora": "HAPVIDA ASSISTENCIA MEDICA S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 30978,
+      "participacao": 55.24
+    },
+    {
+      "municipio": "Cabo de Santo Agostinho",
+      "registro_ans": "5711",
+      "operadora": "BRADESCO SAÚDE S.A.",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 7877,
+      "participacao": 14.05
+    },
+    {
+      "municipio": "Cabo de Santo Agostinho",
+      "registro_ans": "339679",
+      "operadora": "UNIMED CNU - COOPERATIVA CENTRAL",
+      "modalidade": "COOPERATIVA MÉDICA",
+      "beneficiarios": 3300,
+      "participacao": 5.88
+    },
+    {
+      "municipio": "Cabo de Santo Agostinho",
+      "registro_ans": "344885",
+      "operadora": "UNIMED RECIFE COOPERATIVA DE TRABALHO MÉDICO",
+      "modalidade": "COOPERATIVA MÉDICA",
+      "beneficiarios": 2330,
+      "participacao": 4.16
+    },
+    {
+      "municipio": "Cabo de Santo Agostinho",
+      "registro_ans": "6246",
+      "operadora": "SUL AMERICA COMPANHIA DE SEGURO SAÚDE",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 1799,
+      "participacao": 3.21
+    },
+    {
+      "municipio": "Cabo de Santo Agostinho",
+      "registro_ans": "701",
+      "operadora": "UNIMED SEGUROS SAÚDE S/A",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 1773,
+      "participacao": 3.16
+    },
+    {
+      "municipio": "Cabo de Santo Agostinho",
+      "registro_ans": "422053",
+      "operadora": "ASSOCIAÇÃO FCA SAÚDE",
+      "modalidade": "AUTOGESTÃO",
+      "beneficiarios": 1419,
+      "participacao": 2.53
+    },
+    {
+      "municipio": "Cabo de Santo Agostinho",
+      "registro_ans": "326305",
+      "operadora": "AMIL ASSISTÊNCIA MÉDICA INTERNACIONAL S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 1163,
+      "participacao": 2.07
+    },
+    {
+      "municipio": "Cabo de Santo Agostinho",
+      "registro_ans": "359017",
+      "operadora": "NOTRE DAME INTERMÉDICA SAÚDE S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 734,
+      "participacao": 1.31
+    },
+    {
+      "municipio": "Cabo de Santo Agostinho",
+      "registro_ans": "358053",
+      "operadora": "SELECT OPERADORA DE PLANO DE SAUDE LTDA",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 377,
+      "participacao": 0.67
+    },
+    {
+      "municipio": "Camaragibe",
+      "registro_ans": "368253",
+      "operadora": "HAPVIDA ASSISTENCIA MEDICA S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 14601,
+      "participacao": 50.23
+    },
+    {
+      "municipio": "Camaragibe",
+      "registro_ans": "344885",
+      "operadora": "UNIMED RECIFE COOPERATIVA DE TRABALHO MÉDICO",
+      "modalidade": "COOPERATIVA MÉDICA",
+      "beneficiarios": 3230,
+      "participacao": 11.11
+    },
+    {
+      "municipio": "Camaragibe",
+      "registro_ans": "5711",
+      "operadora": "BRADESCO SAÚDE S.A.",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 1770,
+      "participacao": 6.09
+    },
+    {
+      "municipio": "Camaragibe",
+      "registro_ans": "326305",
+      "operadora": "AMIL ASSISTÊNCIA MÉDICA INTERNACIONAL S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 1587,
+      "participacao": 5.46
+    },
+    {
+      "municipio": "Camaragibe",
+      "registro_ans": "6246",
+      "operadora": "SUL AMERICA COMPANHIA DE SEGURO SAÚDE",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 1238,
+      "participacao": 4.26
+    },
+    {
+      "municipio": "Camaragibe",
+      "registro_ans": "421715",
+      "operadora": "BRADESCO SAÚDE - OPERADORA DE PLANOS  S/A",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 993,
+      "participacao": 3.42
+    },
+    {
+      "municipio": "Camaragibe",
+      "registro_ans": "339679",
+      "operadora": "UNIMED CNU - COOPERATIVA CENTRAL",
+      "modalidade": "COOPERATIVA MÉDICA",
+      "beneficiarios": 939,
+      "participacao": 3.23
+    },
+    {
+      "municipio": "Camaragibe",
+      "registro_ans": "358053",
+      "operadora": "SELECT OPERADORA DE PLANO DE SAUDE LTDA",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 434,
+      "participacao": 1.49
+    },
+    {
+      "municipio": "Camaragibe",
+      "registro_ans": "323080",
+      "operadora": "GEAP AUTOGESTÃO EM SAÚDE",
+      "modalidade": "AUTOGESTÃO",
+      "beneficiarios": 416,
+      "participacao": 1.43
+    },
+    {
+      "municipio": "Camaragibe",
+      "registro_ans": "359017",
+      "operadora": "NOTRE DAME INTERMÉDICA SAÚDE S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 364,
+      "participacao": 1.25
+    },
+    {
+      "municipio": "Abreu e Lima",
+      "registro_ans": "368253",
+      "operadora": "HAPVIDA ASSISTENCIA MEDICA S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 10018,
+      "participacao": 54.91
+    },
+    {
+      "municipio": "Abreu e Lima",
+      "registro_ans": "422053",
+      "operadora": "ASSOCIAÇÃO FCA SAÚDE",
+      "modalidade": "AUTOGESTÃO",
+      "beneficiarios": 1831,
+      "participacao": 10.04
+    },
+    {
+      "municipio": "Abreu e Lima",
+      "registro_ans": "339679",
+      "operadora": "UNIMED CNU - COOPERATIVA CENTRAL",
+      "modalidade": "COOPERATIVA MÉDICA",
+      "beneficiarios": 1277,
+      "participacao": 7.0
+    },
+    {
+      "municipio": "Abreu e Lima",
+      "registro_ans": "344885",
+      "operadora": "UNIMED RECIFE COOPERATIVA DE TRABALHO MÉDICO",
+      "modalidade": "COOPERATIVA MÉDICA",
+      "beneficiarios": 1213,
+      "participacao": 6.65
+    },
+    {
+      "municipio": "Abreu e Lima",
+      "registro_ans": "5711",
+      "operadora": "BRADESCO SAÚDE S.A.",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 854,
+      "participacao": 4.68
+    },
+    {
+      "municipio": "Abreu e Lima",
+      "registro_ans": "326305",
+      "operadora": "AMIL ASSISTÊNCIA MÉDICA INTERNACIONAL S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 648,
+      "participacao": 3.55
+    },
+    {
+      "municipio": "Abreu e Lima",
+      "registro_ans": "6246",
+      "operadora": "SUL AMERICA COMPANHIA DE SEGURO SAÚDE",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 399,
+      "participacao": 2.19
+    },
+    {
+      "municipio": "Abreu e Lima",
+      "registro_ans": "416428",
+      "operadora": "SUL AMÉRICA PARANÁ CLÍNICAS SERVIÇOS DE SAÚDE S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 271,
+      "participacao": 1.49
+    },
+    {
+      "municipio": "Abreu e Lima",
+      "registro_ans": "421715",
+      "operadora": "BRADESCO SAÚDE - OPERADORA DE PLANOS  S/A",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 269,
+      "participacao": 1.47
+    },
+    {
+      "municipio": "Abreu e Lima",
+      "registro_ans": "359017",
+      "operadora": "NOTRE DAME INTERMÉDICA SAÚDE S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 200,
+      "participacao": 1.1
+    },
+    {
+      "municipio": "São Lourenço da Mata",
+      "registro_ans": "368253",
+      "operadora": "HAPVIDA ASSISTENCIA MEDICA S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 8400,
+      "participacao": 57.22
+    },
+    {
+      "municipio": "São Lourenço da Mata",
+      "registro_ans": "344885",
+      "operadora": "UNIMED RECIFE COOPERATIVA DE TRABALHO MÉDICO",
+      "modalidade": "COOPERATIVA MÉDICA",
+      "beneficiarios": 1287,
+      "participacao": 8.77
+    },
+    {
+      "municipio": "São Lourenço da Mata",
+      "registro_ans": "5711",
+      "operadora": "BRADESCO SAÚDE S.A.",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 817,
+      "participacao": 5.57
+    },
+    {
+      "municipio": "São Lourenço da Mata",
+      "registro_ans": "339679",
+      "operadora": "UNIMED CNU - COOPERATIVA CENTRAL",
+      "modalidade": "COOPERATIVA MÉDICA",
+      "beneficiarios": 796,
+      "participacao": 5.42
+    },
+    {
+      "municipio": "São Lourenço da Mata",
+      "registro_ans": "326305",
+      "operadora": "AMIL ASSISTÊNCIA MÉDICA INTERNACIONAL S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 638,
+      "participacao": 4.35
+    },
+    {
+      "municipio": "São Lourenço da Mata",
+      "registro_ans": "6246",
+      "operadora": "SUL AMERICA COMPANHIA DE SEGURO SAÚDE",
+      "modalidade": "SEGURADORA ESPECIALIZADA EM SAÚDE",
+      "beneficiarios": 470,
+      "participacao": 3.2
+    },
+    {
+      "municipio": "São Lourenço da Mata",
+      "registro_ans": "421715",
+      "operadora": "BRADESCO SAÚDE - OPERADORA DE PLANOS  S/A",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 449,
+      "participacao": 3.06
+    },
+    {
+      "municipio": "São Lourenço da Mata",
+      "registro_ans": "358053",
+      "operadora": "SELECT OPERADORA DE PLANO DE SAUDE LTDA",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 201,
+      "participacao": 1.37
+    },
+    {
+      "municipio": "São Lourenço da Mata",
+      "registro_ans": "359017",
+      "operadora": "NOTRE DAME INTERMÉDICA SAÚDE S.A.",
+      "modalidade": "MEDICINA DE GRUPO",
+      "beneficiarios": 152,
+      "participacao": 1.04
+    },
+    {
+      "municipio": "São Lourenço da Mata",
+      "registro_ans": "307751",
+      "operadora": "FUNDAÇAO COMPESA DE PREVIDENCIA E ASSISTENCIA - COMPESAPREV",
+      "modalidade": "AUTOGESTÃO",
+      "beneficiarios": 148,
+      "participacao": 1.01
+    }
+  ]
+}
